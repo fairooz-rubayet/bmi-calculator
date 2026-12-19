@@ -27,7 +27,7 @@ public class BmiCalculator {
         };
     }
 
-    /** Weight range (kg) corresponding to BMI 18.5–24.9 for a height in metres. */
+    /** Weight range (kg) corresponding to BMI 18.5-24.9 for a height in metres. */
     public static double[] healthyWeightRangeKg(double heightM) {
         if (heightM <= 0) throw new IllegalArgumentException("height must be positive");
         return new double[]{18.5 * heightM * heightM, 24.9 * heightM * heightM};
@@ -38,6 +38,6 @@ public class BmiCalculator {
         System.out.printf("70 kg @ 1.75 m: BMI %.1f (%s)%n", bmi, category(bmi));
         System.out.printf("BMR (M, 70kg, 175cm, 30y): %.0f kcal/day%n", bmr('M', 70, 175, 30));
         double[] range = healthyWeightRangeKg(1.75);
-        System.out.printf("healthy weight range @1.75m: %.1f–%.1f kg%n", range[0], range[1]);
+        System.out.printf("healthy weight range @1.75m: %.1f - %.1f kg%n", range[0], range[1]);
     }
 }
